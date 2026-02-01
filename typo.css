@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css?family=Amatic+SC|Montserrat:400,700|Seymour+One&display=swap');
+
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 95%;
+    margin: 1 auto;
+}
+h1, p {
+    font-size: 3em;
+}
+h1 {
+    margin: 3em 0 -.2em;
+    font-family: 'Seymour One', sans-serif;
+}
+section {
+    display: grid;
+    grid-template-columns: repeat(3,auto);
+    grid-gap: 2em;
+    margin-top: 2em;
+}
+.card {
+    background-color: #eeeeee;
+    padding: 1.7em;
+}
+blockquote {
+    margin: 0;
+}
+span {
+    width: 70px;
+    height: 70px;
+    display: block;
+    background: rgb(207, 57, 57);
+    border-radius: 50%;
+    margin: 0 auto;
+}
+cite {
+    font-style: normal;
+    font-family: 'Amatic SC', cursive;
+    font-size: 1em;
+}
+
